@@ -1,6 +1,6 @@
 # NoSql y DockerCompose
 En esta práctica se llevo a cabo la descarga de herramientas como docker compose, docker y couchdb, haciendo las respectivas configuraciones para cada una de las herramientas. Todo el proceso se llevó a cabo mediante comandos de consola. Adjunto enlaces que sirvan de referencia para la instalación de las herramientas.
-###Docker
+### Docker
 [Enlace de instalación de docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04)
 
 ### CouchDb
@@ -10,21 +10,20 @@ Después de haber instalado las herramientas, clonamos el repositorio para luego
 
 ## CouchDb comandos
 
-**Ver status de couch db en local: ** ``` sudo service couchdb status ```
+**Ver status de couch db en local:** ``` sudo service couchdb status ```
 
-**Levantar couch db en local: ** ``` sudo service couchdb start ```
+**Levantar couch db en local:** ``` sudo service couchdb start ```
 
-**Detener couch db en local: ** ``` sudo service couchdb stop ```
+**Detener couch db en local:** ``` sudo service couchdb stop ```
 
 
-##Docker-Compose comandos
+## Docker-Compose comandos
 
-**Ver status de couch db en docker-compose: ** ``` docker-compose status ```
+**Ver status de couch db en docker-compose:** ``` docker-compose status ```
 
-**Desplegar couch db en docker-compose: ** ``` docker-compose up -d ```
+**Desplegar couch db en docker-compose:** ``` docker-compose up -d ```
 
-**Iniciar couch db en docker-compose: ** ``` docker-compose start ```
+**Iniciar couch db en docker-compose:** ``` docker-compose start ```
 
-**Parar couch db en docker-compose: ** ``` docker-compose stop ```
+**Parar couch db en docker-compose:** ``` docker-compose stop ```
 
-##Docker-Compose
